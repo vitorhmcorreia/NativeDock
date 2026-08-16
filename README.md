@@ -1,0 +1,81 @@
+<div align="center">
+
+<img src="assets/logo.png" width="34" alt="NativeDock" />
+
+# Native Dock
+
+**Modern Dock for Windows 11**
+
+A dock that takes over the bottom of your screen and gives Windows 11 the launcher it never had.
+Magnifying icons, your pinned apps, and a tidy system tray in one floating pill.
+
+[![Download](https://img.shields.io/badge/Download-latest%20release-0A84FF?style=for-the-badge)](https://github.com/djekanovic/NativeDock/releases/latest)
+&nbsp;
+![Windows 11](https://img.shields.io/badge/Windows%2011-x64-1C1C1E?style=for-the-badge)
+
+<img src="assets/dock.png" width="820" alt="The NativeDock pill with app icons and the system tray" />
+
+</div>
+
+---
+
+## Install
+
+1. Download **NativeDock.exe** from the [latest release](https://github.com/djekanovic/NativeDock/releases/latest).
+2. Install the [.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0/runtime) if you don't have it. Windows will tell you if it's missing.
+3. Run the exe.
+
+That's the whole thing: one file, no installer, nothing in Program Files. On first launch the dock
+picks up the apps already pinned to your taskbar, so it feels familiar straight away.
+
+To quit, open **Settings** from the gear in the dock and choose **Quit NativeDock**. Your Windows
+taskbar comes back exactly as it was.
+
+## What you get
+
+**A dock that reacts to you.** Icons swell as the pointer sweeps across them, with the magnification
+strength and reach under your control. Running apps carry a dot, unpinned ones can show up while
+they're open, and dragging an icon reorders the dock.
+
+**Your system tray, rebuilt.** The pill ends in a proper tray: input language, network, sound,
+settings, hidden icons, and a clock with the date. Language, Wi-Fi, and the calendar open panels
+drawn by the dock itself, so they match the pill instead of fighting it. Sound and settings hand off
+to the real Windows quick settings pane, because brightness, cast, and accessibility belong to
+Windows, and that pane is parked neatly above the dock rather than in the corner.
+
+**Out of the way when it should be.** Full-screen apps and games get the whole screen, including
+borderless windowed ones. Turn on auto-hide and the dock slips off the bottom of the screen
+entirely, sliding back the moment you point at the bottom edge.
+
+**Yours to shape.** Icon size, magnification, corner radius, and the gap from the screen edge are
+all live sliders, so you see each change as you drag. The dock follows your Windows light or dark
+theme, or you can pin it to one.
+
+## A closer look
+
+<div align="center">
+<img src="assets/desktop.png" width="900" alt="NativeDock sitting at the bottom of an ultrawide desktop" />
+</div>
+
+Hiding the Windows taskbar is optional. With it on, the dock is the only thing along the bottom of
+your screen and it reserves the space maximized windows need.
+
+<div align="center">
+<img src="assets/settings.png" width="330" alt="The NativeDock settings window" />
+</div>
+
+Everything lives in one short Settings window: appearance at the top, behavior underneath, and a
+**Restore taskbar** button for the times you want the stock taskbar back without quitting.
+
+## Good to know
+
+- Windows 11 on x64, and the dock lives on your primary display.
+- Settings and pins are kept in `%LocalAppData%\NativeDock`, so removing the exe leaves nothing behind but that folder.
+- Hiding the Windows taskbar is a system-wide change while the dock runs. Quitting, or the **Restore taskbar** button, puts it back.
+- Windows may warn you about an unrecognized app the first time, since the exe isn't code-signed. Choose **More info**, then **Run anyway**.
+
+---
+
+<div align="center">
+<sub>© 2026 djekanovic</sub>
+</div>
