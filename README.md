@@ -33,6 +33,10 @@ taskbar comes back exactly as it was.
 
 ## What you get
 
+**A dock that stays in front.** It holds its place above browsers, Explorer, and other windows, so
+it doesn't disappear the moment you click into an app. Right-click an icon for a menu that matches
+the dock, including **End task** when you need to force-close something.
+
 **A dock that reacts to you.** Icons swell as the pointer sweeps across them, with the magnification
 strength and reach under your control. Running apps carry a dot, unpinned ones can show up while
 they're open, and dragging an icon reorders the dock.
@@ -47,9 +51,9 @@ Windows, and that pane is parked neatly above the dock rather than in the corner
 borderless windowed ones. Turn on auto-hide and the dock slips off the bottom of the screen
 entirely, sliding back the moment you point at the bottom edge.
 
-**Yours to shape.** Icon size, magnification, corner radius, and the gap from the screen edge are
-all live sliders, so you see each change as you drag. The dock follows your Windows light or dark
-theme, or you can pin it to one.
+**Yours to shape.** Icon size, magnification, corner radius, the gap from the screen edge, and
+transparency are all live sliders, so you see each change as you drag. The dock follows your Windows
+light or dark theme, or you can pin it to one.
 
 ## A closer look
 
