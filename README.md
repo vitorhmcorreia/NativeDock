@@ -39,9 +39,10 @@ the dock, including **End task** when you need to force-close something.
 
 **A dock that reacts to you.** Icons swell as the pointer sweeps across them, smoothly, without the
 pill twitching. Magnification strength and reach stay under your control. Running apps carry a dot,
-unpinned ones can show up while they're open, and dragging an icon reorders the dock. Chrome and
-Edge web apps pinned to the Windows taskbar come along too, with a setting to hide them if you want
-a cleaner dock.
+unpinned ones can show up while they're open, and dragging a pin slides the others into place.
+Pins stay in sync with the Windows taskbar both ways, including Store apps with their real icons.
+Chrome and Edge web apps pinned to the taskbar come along too, with a setting to hide them if you
+want a cleaner dock.
 
 **Your system tray, rebuilt.** The pill ends in a proper tray: input language, network, sound,
 settings, hidden icons, and a clock with the date. Language, Wi-Fi, and the calendar open panels
@@ -50,8 +51,8 @@ to the real Windows quick settings pane, because brightness, cast, and accessibi
 Windows, and that pane is parked neatly above the dock rather than in the corner.
 
 **Out of the way when it should be.** Full-screen apps and games get the whole screen, including
-borderless windowed ones. Turn on auto-hide and the dock slips off the bottom of the screen
-entirely, sliding back the moment you point at the bottom edge.
+borderless windowed ones. Turn on auto-hide and the dock eases off the bottom of the screen,
+then slides back the moment you point at the bottom edge.
 
 **Yours to shape.** Icon size, magnification, corner radius, the gap from the screen edge, and
 transparency are all live sliders, so you see each change as you drag. The dock follows your Windows
