@@ -37,9 +37,11 @@ taskbar comes back exactly as it was.
 it doesn't disappear the moment you click into an app. Right-click an icon for a menu that matches
 the dock, including **End task** when you need to force-close something.
 
-**A dock that reacts to you.** Icons swell as the pointer sweeps across them, with the magnification
-strength and reach under your control. Running apps carry a dot, unpinned ones can show up while
-they're open, and dragging an icon reorders the dock.
+**A dock that reacts to you.** Icons swell as the pointer sweeps across them, smoothly, without the
+pill twitching. Magnification strength and reach stay under your control. Running apps carry a dot,
+unpinned ones can show up while they're open, and dragging an icon reorders the dock. Chrome and
+Edge web apps pinned to the Windows taskbar come along too, with a setting to hide them if you want
+a cleaner dock.
 
 **Your system tray, rebuilt.** The pill ends in a proper tray: input language, network, sound,
 settings, hidden icons, and a clock with the date. Language, Wi-Fi, and the calendar open panels
@@ -68,8 +70,10 @@ your screen and it reserves the space maximized windows need.
 <img src="assets/settings.png" width="330" alt="The NativeDock settings window" />
 </div>
 
-Everything lives in one short Settings window: appearance at the top, behavior underneath, and a
-**Restore taskbar** button for the times you want the stock taskbar back without quitting.
+Everything lives in one short Settings window: the version at the top, appearance underneath,
+behavior below that, and a **Restore taskbar** button for the times you want the stock taskbar back
+without quitting. When a newer NativeDock is out, Settings and a small notice offer a download.
+Nothing updates itself.
 
 ## Good to know
 
