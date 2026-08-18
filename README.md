@@ -13,7 +13,7 @@ Magnifying icons, your pinned apps, and a tidy system tray in one floating pill.
 &nbsp;
 ![Windows 11](https://img.shields.io/badge/Windows%2011-x64-1C1C1E?style=for-the-badge)
 
-<img src="assets/dock.png" width="820" alt="The NativeDock pill with app icons and the system tray" />
+<img src="assets/nativedock-v1.3.0.gif" width="820" alt="NativeDock demo: magnification, pin reorder, and auto-hide" />
 
 </div>
 
