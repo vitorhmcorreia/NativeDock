@@ -9,9 +9,15 @@
 A dock that takes over the bottom of your screen and gives Windows 11 the launcher it never had.
 Magnifying icons, your pinned apps, and a tidy system tray in one floating pill.
 
-[![Download](https://img.shields.io/badge/Download-latest%20release-0A84FF?style=for-the-badge)](https://github.com/djekanovic/NativeDock/releases/latest)
-&nbsp;
+<a href="https://apps.microsoft.com/detail/9P47W56Q8SZB?mode=direct">
+  <img src="assets/microsoft-store-badge.svg" width="200" alt="Get it from Microsoft" />
+</a>
+
+<br/>
+
 ![Windows 11](https://img.shields.io/badge/Windows%2011-x64-1C1C1E?style=for-the-badge)
+&nbsp;
+[![GitHub release](https://img.shields.io/badge/Portable-GitHub%20exe-6E6E73?style=for-the-badge)](https://github.com/djekanovic/NativeDock/releases/latest)
 
 <img src="assets/nativedock-v1.3.0.gif" width="820" alt="NativeDock demo: magnification, pin reorder, and auto-hide" />
 
@@ -21,15 +27,29 @@ Magnifying icons, your pinned apps, and a tidy system tray in one floating pill.
 
 ## Install
 
-1. Download **NativeDock.exe** from the [latest release](https://github.com/djekanovic/NativeDock/releases/latest).
+**Microsoft Store is the recommended way to install NativeDock.** It stays updated with the rest of your apps, and you don't have to fetch a runtime yourself.
+
+<div align="center">
+
+<a href="https://apps.microsoft.com/detail/9P47W56Q8SZB?mode=direct">
+  <img src="assets/microsoft-store-badge.svg" width="200" alt="Get it from Microsoft" />
+</a>
+
+</div>
+
+Open it in the [Microsoft Store](https://apps.microsoft.com/detail/9P47W56Q8SZB?mode=direct) and install. On first launch the dock picks up the apps already pinned to your taskbar, so it feels familiar straight away.
+
+To quit, open **Settings** from the gear in the dock and choose **Quit NativeDock**. Your Windows taskbar comes back exactly as it was.
+
+### Portable exe
+
+If you'd rather run a single file from [GitHub Releases](https://github.com/djekanovic/NativeDock/releases/latest):
+
+1. Download **NativeDock.exe**.
 2. Install the [.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0/runtime) if you don't have it. Windows will tell you if it's missing.
 3. Run the exe.
 
-That's the whole thing: one file, no installer, nothing in Program Files. On first launch the dock
-picks up the apps already pinned to your taskbar, so it feels familiar straight away.
-
-To quit, open **Settings** from the gear in the dock and choose **Quit NativeDock**. Your Windows
-taskbar comes back exactly as it was.
+Windows may warn you about an unrecognized app the first time, since this build isn't Store-signed. Choose **More info**, then **Run anyway**.
 
 ## What you get
 
@@ -73,15 +93,14 @@ your screen and it reserves the space maximized windows need.
 
 Everything lives in one short Settings window: the version at the top, appearance underneath,
 behavior below that, and a **Restore taskbar** button for the times you want the stock taskbar back
-without quitting. When a newer NativeDock is out, Settings and a small notice offer a download.
-Nothing updates itself.
+without quitting. The Store build updates from Microsoft Store. The portable exe offers a download
+when a newer GitHub release is out.
 
 ## Good to know
 
 - Windows 11 on x64, and the dock lives on your primary display.
-- Settings and pins are kept in `%LocalAppData%\NativeDock`, so removing the exe leaves nothing behind but that folder.
+- Settings and pins are kept in your profile, so removing the app leaves nothing behind but that folder.
 - Hiding the Windows taskbar is a system-wide change while the dock runs. Quitting, or the **Restore taskbar** button, puts it back.
-- Windows may warn you about an unrecognized app the first time, since the exe isn't code-signed. Choose **More info**, then **Run anyway**.
 
 ---
 
